@@ -1,0 +1,8 @@
+{
+  "name": "LensScout AR",
+  "description": "An intelligent photo tourism companion that identifies landmarks, fetches their history via Google Search, and narrates stories.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
